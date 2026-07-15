@@ -9,7 +9,7 @@ Soy estudiante, enfocado en aprender diversas cosas.
 * Objetivo profesional: mi objetivo es estudiar una carrera, como la ciencia de datos
 
 ## Habilidades
-* Lenguajes: HTML, CSS, JavaScript, Python (conocimientos basicos)
+* Lenguajes: HTML,Python (conocimientos basicos)
 * Herramientas: VS Code.
 
 ## Proyectos destacados
