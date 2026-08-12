@@ -1,0 +1,65 @@
+<html>
+<head>
+<style>
+    .button {
+        border: none ;
+        color: black;
+        padding: 15px 30px;
+        text-align: center;
+        text-decoration:none;
+        display: inline-block;
+        font-size: 15px;
+        margin: 3px 5px;
+        transition: background-color 0,3s, transform 0,3;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+.button-primary{
+background-color: blue;
+}
+
+.button-primary:hover {
+    background-color: yellow ;
+    }
+
+.button-secondary{
+    background-color: green;
+}
+
+.button-secondary:hover{
+    background-color: aqua;
+}
+
+.button-denger{
+    background-color: bisque;
+}
+
+.button-denger:hover{
+    background-color: tomato;
+
+}
+.button-warning{
+    background-color: plum;
+}
+.button-warning:hover{
+    background-color: limegreen;
+
+}
+.button:hover{
+    transform:scale(1.05)
+}
+</style>
+
+<body>
+    <h2> botones estilizados</h2>
+
+    <button class="button button-primary">  primario </button>
+    <button class="button button-secondary"> secundario </button>
+    <button class=" button button-denger"> peligro </button>
+    <button class="button button-warning"> advertencia </button>
+
+</body>
+
+</head>
+</html>

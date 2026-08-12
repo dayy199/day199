@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vih_prevencion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/logo_vih.png" rel="icon">
+</head>
+
+<p  style="color: purple; font-size: 14px;"> omg un parrafo en CSS en linea</p>
+
+<style> 
+
+    p { 
+        color: purple;
+        font-size: 18px;
+    }
+</style>
+
+<!-------------BODY-------------->
+
+<body>
+
+    <!-----------HEADER------------->
+
+
+    <header>
+        <a href="#inicio" class="logo">
+            <img src="img/logo_vih.png" width="100px" alt="vih_prevencion">
+
+        </a>
+
+
+        <nav>
+            <a href="#info"> INFORMACION </a>
+            <a href="#test"> TESTIMONIOS </a>
+            <a href="#video"> VIDEOS </a>
+            <a href="#galeria"> GALERÍA </a>
+            <a href="#entid"> ENTIDADES </a>
+
+        </nav>
+        <button class="menu-btn" aria-label="Menú"> ☰ </button>
+    </header>
+
+    <!----------EJEMPLO BOTONES---------->
+
+<section id=" ejemplo-botones>"
+     <h2> ejemplo </h2>
+    <button class="boton-ejemplo"> haz click</button>
+    <button class="boton-ejemplo, boton secundario">
+        otro boton 
+    </button> 
+</section>
+
+
+    <!---------SLIDER---------->
+
+    <section class="slider" id="inicio">
+
+        </div class="slide activo slide-2">
+        <img src="img/slide2.jpg" alt="rompe el estigma" class="slide-bg">
+        <div class="slide-overlay">
+
+            <div class="slide-contenido">
+                <h2> ROMPE <span> el Estigma </span></h2>
+                <p> El conocimiento derriba mitos</p>
+                <a href="#info" class="btn"> conoce Más </a>
+
+            </div>
+        </div>
+        </div>
+
+
+        </div class="slide activo slide-3">
+        <img src="img/slider3.png" alt="prevencion es vida " class="slide-bg">
+        <div class="slide-overlay">
+
+            <div class="slide-contenido">
+                <h2> PREVENCIÓN<span> es vida </span></h2>
+                <p> Prevenir es un acto de amor propio y colectivo. </p>
+                <a href="#entid" class="btn"> busca ayuda </a>
+
+
+            </div class="slide activo slide-1">
+            <img src="img/slide1.jpg" alt="el vih no distingue la edad " class="slide-bg">
+            <div class="slide-overlay">
+
+                <div class="slide-contenido">
+                    <h2> <span> prevenir es vida </span></h2>
+                    <p> La edad no importa </p>
+                    <a href="#test" class="btn"> mira los testimonios </a>
+
+
+
+
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-flechas">
+            <button class="flecha" onclick="anteriorSlide()">&#8592; </button>
+            <button class="flecha" onclick="siguienteSlide() ">&#8594; </button>
+        </div>
+
+        <div class="slider-puntos">
+            <button class="punto activo" onclick="mostrarslide(0)"> </button>
+            <button class="punto" onclick="mostrarslide(1)"> </button>
+            <button class="punto" onclick="mostrarslide(2)"> </button>
+
+        </div>
+    </section>
+
+
+    <!---------------INFO------------->
+
+    <section id="info">
+        <div class="titulo-seccion">
+
+            <h1> ¿Qué debes saber sobre el VIH? </h1>
+            <div class="linea"> </div>
+            <p> informacion sobre el VIH para los jovenes de colombia </p>
+        </div>
+
+        <div class="fotos-grid">
+
+            <div class="foto-card">
+                <div class="imagen bg-1">
+                    <img src="img/img1.png" alt="¿Que es el VIH?">
+                    <h3> El VIH (Virus de la Inmunodeficiencia Humana) es una infección que puede afectar a cualquier
+                        persona y se transmite principalmente por relaciones sexuales sin protección, compartir agujas o
+                        de madre a hijo durante el embarazo, parto o lactancia si no hay tratamiento.</h3>
+
+
+                    <div class="foto-card">
+                        <div class="imagen bg-1">
+                            <img src="img/img2.png" alt="Forma de prevencion">
+
+                        </div>
+
+                        <div class="info">
+                            <h3>La prevención del VIH incluye el uso correcto del preservativo en todas las relaciones
+                                sexuales, la realización periódica de pruebas cuando exista riesgo, evitar compartir
+                                agujas o jeringas y recibir información confiable sobre salud sexual. Además, acudir a
+                                los servicios de salud permite acceder a orientación y, cuando corresponde, a métodos de
+                                prevención y tratamiento que ayudan a reducir el riesgo de transmisión.</h3>
+                        </div>
+
+
+                        <div class="foto-card">
+                            <div class="imagen bg-1">
+                                <img src="img/img3.png" alt="Tratamientos en Colombia">
+
+                            </div>
+
+                            <div class="info">
+                                <h3>En Colombia, el tratamiento del VIH es gratuito para las personas afiliadas al
+                                    sistema de salud y consiste en la terapia antirretroviral (TAR), un conjunto de
+                                    medicamentos que controla el virus, fortalece el sistema inmunológico y permite
+                                    llevar una vida larga y saludable. Es fundamental iniciar el tratamiento lo antes
+                                    posible, tomar los medicamentos todos los días según las indicaciones médicas y
+                                    asistir a los controles periódicos.</h3>
+                            </div>
+
+
+
+
+
+                        </div>
+
+
+                    </div>
+    </section>
+
+    <!-----------Testimonios-------->
+
+    <section id="test">
+        <div class="titulo-seccion">
+
+            <h2>TESTIMONIOS</h2>
+            <div class="linea"></div>
+
+            <p> En esta secccion encontraras testimonios de personas que fueron afectadas por el VIH </p>
+
+
+        </div>
+
+        <div class="testimonios-grid">
+
+
+
+            <div class="testimonio">
+                <div class="comillas"></div>
+
+                <p> hola,mi nombre es Jeronimo tengo 30. Cuando recibí mi diagnóstico de VIH hace cinco años, sentí que
+                    el mundo se me venía abajo y que mi vida profesional y personal había terminado. Sin embargo,
+                    gracias al inicio inmediato de mi tratamiento antirretroviral y al apoyo de un grupo de psicólogos,
+                    entendí que el virus es solo una condición de salud, no una sentencia. Hoy en día soy indetectable,
+                    lo que significa que el virus es intransmisible, y llevo una rutina completamente normal,
+                    demostrándome a mí mismo que se puede florecer y cumplir metas sin importar el diagnóstico </p>
+                <div class="autor">
+
+                    <div class="avatar"> J </div>
+                    <div class="autor-info">
+
+                        <span> Jeronimo, 30 años</span>
+                        <span> Bogota, bosa</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="testimonio">
+                <div class="comillas"></div>
+
+                <p> Hola, mi nombre es Andres, tengo 27 años. A diferencia de lo que muchos creen, el VIH no discrimina
+                    edad ni género, y yo lo descubrí en un chequeo de rutina tras una ruptura amorosa. Al principio el
+                    miedo al estigma social me paralizó, pero el personal médico me explicó que la detección temprana
+                    cambia por completo el panorama. Llevar diez años tomando una pastilla diaria me ha permitido
+                    mantener una salud excelente, ver crecer a mis hijos y comprender que la verdadera batalla no es
+                    contra el virus, sino contra la desinformación que aún existe en la sociedad</p>
+                <div class="autor">
+
+                    <div class="avatar"> A </div>
+                    <div class="autor-info">
+
+                        <span> Andres, 27 años</span>
+                        <span> cali</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="testimonio">
+                <div class="comillas"></div>
+
+                <p> Hola, mi nombre es Camila, tengo 18 años. Enterarme de que era seropositivo fue un proceso solitario
+                    porque temía el rechazo de mi familia y de mis amigos más cercanos. Decidir hablarlo con ellos fue
+                    el paso más difícil, pero también el más liberador, ya que su empatía y acompañamiento se
+                    convirtieron en mi mayor motor para no abandonar el tratamiento. El VIH me enseñó a valorar las
+                    redes de apoyo y a entender que el autocuidado y el amor propio son fundamentales para mantener una
+                    excelente calidad de vida física y emocional</p>
+                <div class="autor">
+
+                    <div class="avatar"> C </div>
+                    <div class="autor-info">
+
+                        <span> Camila, 18 años</span>
+                        <span> Cartagena </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!------------Video------------->
+
+    <section id="video">
+        <div class="titulo-seccion">
+
+            <h2>Video informativo</h2>
+            <div class="linea"></div>
+            <p> En este video informativo podras adquirir informacion util</p>
+        </div>
+
+        <div class="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/W26KvUIZw8k?si=fQEmMJCBK8RDUnM3"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!----------GALERIA---------->
+    <section id="galeria">
+        <div class="titulo-seccion">
+
+            <h2>GALERIA</h2>
+            <div class="linea"></div>
+            <p> Imagenes de campañas y acciones de prevencion en Colombia </p>
+        </div>
+
+
+
+        <div class="galeria-grid">
+
+            <div class="galeria-item" data-src="img/gal1.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g1">
+                    <img src="img/gal1.png" alt="">
+                </div>
+
+                <div class="overlay"> 🔍 </div>
+            </div>
+
+
+            
+            <div class="galeria-item" data-src="img/gal2.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g2">
+                    <img src="img/gal2.png" alt="">
+                </div>
+
+                <div class="overlay"> 🚷 </div>
+            </div>
+
+
+
+            <div class="galeria-item" data-src="img/gal3.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g3">
+                    <img src="img/gal3.png" alt="">
+                </div>
+
+                <div class="overlay"> 💉 </div>
+            </div>
+
+
+
+                <div class="galeria-item" data-src="img/gal4.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g4">
+                    <img src="img/gal4.png" alt="">
+                </div>
+
+                <div class="overlay"> 🔔 </div>
+            </div>
+
+
+ <div class="galeria-item" data-src="img/gal5.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g5">
+                    <img src="img/gal5.png" alt="">
+                </div>
+
+                <div class="overlay"> 🎗️ </div>
+            </div>
+    
+
+
+             <div class="galeria-item" data-src="img/gal6.png" data-alt="Campaña de prevencion del VIH">
+                <div class="img-placeholder g6">
+                    <img src="img/gal6.png" alt="">
+                </div>
+
+                <div class="overlay"> 🧸 </div>
+            </div>
+         </div>
+</section>
+
+<!-------------LIGHTBOX---------->
+
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-cerrar" onclick="cerrarLightbox()">X</button>></button>
+    <div class="lightbox-contenido">
+        <img class="lightbox-img-real" id="lightbox-img-real" src="" alt="">/>
+     </div>
+</div>
+ 
+
+<!----------ENTIDADES--------->
+ <section id="entid">
+        <div class="titulo-seccion">
+
+            <h2>ENTIDADES</h2>
+            <div class="linea"></div>
+            <p>Aca encontraras a entidades con las que te puedes contactar y pedir ayuda </p>
+        </div>
+
+        <div class="Entidades-grid">
+
+            <a href="https://fundacioneudes.co/" target="_blank">
+
+                <div class="icono"> 👼 </div>
+                <h3> FUNDACION EUDES</h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+
+
+
+     <a href="https://www.faae.org.co/premios-nacionales/solidaridad-2001-liga-colombiana-de-lucha-contra-el-sida-seccional-bogota-cundinamarca/" target="_blank">
+
+                <div class="icono"> 🐽 </div>
+                <h3> FUNDACION FAAE </h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+
+
+<a href="https://www.redsomos.org/" target="_blank">
+
+                <div class="icono"> 👬 </div>
+                <h3> FUNDACION RED SOMOS </h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+
+<a href="https://www.aidforaidscolombia.org/" target="_blank">
+
+                <div class="icono"> 👀 </div>
+                <h3> FUNDACION ADI FOR  </h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+
+
+     <a href="https://planetaamor.co/" target="_blank">
+
+                <div class="icono"> 🐦‍🔥 </div>
+                <h3> FUNDACION PLANETA AMOR </h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+
+
+      <a href="https://www.reviva.org.co/inicio/" target="_blank">
+
+                <div class="icono"> 🌈 </div>
+                <h3> FUNDACION REVIVA </h3>
+                <P> Fundacion de prevencion contra el VIH- Colombia</P>
+               
+     </a>
+</div>
+
+
+
+</body>
+
+</html>
